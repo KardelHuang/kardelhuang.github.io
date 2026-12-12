@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "id": "sample-warrior",
+  "name": "示範戰士",
+  "category": "warrior",
+  "region": "TW",
+  "gameVersion": "示範版本",
+  "updatedAt": "2026-12-12",
+  "summary": "示範職業定位：近戰、高生存的前排職業。",
+  "isSample": true,
+  "runes": [
+    {
+      "slot": "武器",
+      "name": "示範符文 A",
+      "reason": "示範理由：提高主要輸出技能傷害。",
+      "alternatives": [
+        { "name": "示範符文 B", "note": "尚未取得 A 時的過渡選擇" }
+      ],
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-12" }
+      ]
+    },
+    {
+      "slot": "防具",
+      "name": "示範符文 C",
+      "reason": "示範理由：提高生存能力。",
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-12" }
+      ]
+    }
+  ],
+  "skillEnhancements": [
+    {
+      "skill": "示範技能一",
+      "priority": 1,
+      "items": ["傷害提升", "冷卻縮短", "範圍擴大"],
+      "reason": "示範理由：主要輸出來源，優先強化。",
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-12" }
+      ]
+    },
+    {
+      "skill": "示範技能二",
+      "priority": 2,
+      "items": ["持續時間增加"],
+      "reason": "示範理由：輔助技能，次要強化。",
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-12" }
+      ]
+    }
+  ]
+}

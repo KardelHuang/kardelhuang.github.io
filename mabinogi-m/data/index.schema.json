@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kardelhuang.github.io/mabinogi-m/data/index.schema.json",
+  "title": "瑪奇M 職業清單",
+  "description": "mabinogi-m/data/classes/index.json 的格式。欄位說明見 SCHEMA.md。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["region", "updatedAt", "categories", "classes"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "region": { "const": "TW" },
+    "updatedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "format": "date" },
+    "categories": {
+      "type": "array",
+      "description": "系別，依顯示順序排列",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "classes": {
+      "type": "array",
+      "description": "職業清單，依顯示順序排列；每筆需有對應的 <id>.json",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "category": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "id": "sample-mage",
+  "name": "示範法師",
+  "category": "mage",
+  "region": "TW",
+  "gameVersion": "示範版本",
+  "updatedAt": "2026-12-12",
+  "summary": "示範職業定位：遠距離範圍魔法輸出。",
+  "isSample": true,
+  "runes": [
+    {
+      "slot": "武器",
+      "name": "示範符文 D",
+      "reason": "示範理由：提高魔法傷害。",
+      "sources": [
+        { "title": "示範來源一", "url": "https://example.com/", "accessedAt": "2026-12-12" },
+        { "title": "示範來源二", "url": "https://example.org/", "accessedAt": "2026-12-12" }
+      ]
+    }
+  ],
+  "skillEnhancements": [
+    {
+      "skill": "示範技能三",
+      "priority": 1,
+      "items": ["傷害提升", "詠唱時間縮短"],
+      "reason": "示範理由：主力技能。",
+      "sources": [
+        { "title": "示範來源一", "url": "https://example.com/", "accessedAt": "2026-12-12" }
+      ]
+    }
+  ]
+}

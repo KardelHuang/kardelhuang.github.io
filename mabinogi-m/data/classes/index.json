@@ -1,0 +1,13 @@
+{
+  "$schema": "../index.schema.json",
+  "region": "TW",
+  "updatedAt": "2026-12-12",
+  "categories": [
+    { "id": "warrior", "name": "戰士系（示範）" },
+    { "id": "mage", "name": "法師系（示範）" }
+  ],
+  "classes": [
+    { "id": "sample-warrior", "name": "示範戰士", "category": "warrior" },
+    { "id": "sample-mage", "name": "示範法師", "category": "mage" }
+  ]
+}

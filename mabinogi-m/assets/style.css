@@ -1,0 +1,99 @@
+:root {
+  --bg: #f7f7f9;
+  --fg: #1f2328;
+  --muted: #656d76;
+  --card: #ffffff;
+  --line: #d0d7de;
+  --accent: #6f42c1;
+  --warn-bg: #fff8c5;
+  --warn-line: #d4a72c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8d96a0;
+    --card: #161b22;
+    --line: #30363d;
+    --accent: #b392f0;
+    --warn-bg: #3b2e0a;
+    --warn-line: #9e6a03;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent); }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+.site-header { background: var(--card); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; align-items: center; gap: 8px; min-height: 56px; }
+.site-title { font-weight: 700; font-size: 1.1rem; color: var(--fg); text-decoration: none; }
+.badge { font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: #fff; }
+
+main { padding-top: 16px; padding-bottom: 32px; }
+h1 { font-size: 1.6rem; margin: .5em 0 .2em; }
+h2 { font-size: 1.25rem; margin: 1.5em 0 .6em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }
+
+.meta, .muted, .status { color: var(--muted); }
+.meta { margin-top: 0; font-size: .9rem; }
+.breadcrumb { font-size: .9rem; color: var(--muted); }
+
+.notice, .error {
+  padding: 10px 14px;
+  border: 1px solid var(--warn-line);
+  background: var(--warn-bg);
+  border-radius: 6px;
+}
+
+.class-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+.class-card {
+  display: block;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--fg);
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+}
+.class-card:hover, .class-card:focus { border-color: var(--accent); color: var(--accent); }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { white-space: nowrap; background: var(--bg); }
+
+ul.sources, ul.plain, ol.plain-ol { margin: 0; padding-left: 1.2em; }
+ul.sources { font-size: .85rem; }
+
+.site-footer { color: var(--muted); font-size: .8rem; padding-bottom: 24px; }
+
+/* 手機：表格改為卡片，每列一張，欄名顯示在左側 */
+@media (max-width: 640px) {
+  h1 { font-size: 1.35rem; }
+  table, thead, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  tr { margin-bottom: 12px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  td { border: none; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 6.5em minmax(0, 1fr); overflow-wrap: anywhere; gap: 8px; }
+  td:last-child { border-bottom: none; }
+  td::before { content: attr(data-label); font-weight: 600; color: var(--muted); }
+}
