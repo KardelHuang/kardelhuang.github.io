@@ -144,7 +144,7 @@ mabinogi-m/data/
 
 ## 新增一個職業的步驟
 
-1. 在 `classes/` 新增 `<class-id>.json`（可複製 `sample-warrior.json` 改寫並刪除 `isSample`）。
+1. 在 `classes/` 新增 `<class-id>.json`（可複製現有職業檔，例如 `swordsman.json` 改寫；正式資料不要加 `isSample`）。
 2. 在 `classes/index.json` 的 `classes` 加上同 `id`、`name`、`category` 的一筆；若是新系別，同時加到 `categories`。
 3. 更新 `index.json` 的 `updatedAt`。
 4. 執行 `python mabinogi-m/tools/validate.py` 確認通過。
