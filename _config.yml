@@ -17,3 +17,12 @@ mermaid:
 # Enable or disable the side/mobile menu globally
 # Nav menu can also be selectively enabled or disabled using page variables or the minimal layout
 nav_enabled: true
+
+# 瑪奇M 資料站（/mabinogi-m/）是獨立的純靜態網站：
+# 其中的 Markdown（如 data/SCHEMA.md）不列入本站側欄與搜尋。
+defaults:
+  - scope:
+      path: "mabinogi-m"
+    values:
+      nav_exclude: true
+      search_exclude: true
