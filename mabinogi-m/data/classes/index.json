@@ -1,13 +1,128 @@
 {
   "$schema": "../index.schema.json",
   "region": "TW",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "categories": [
-    { "id": "warrior", "name": "戰士系（示範）" },
-    { "id": "mage", "name": "法師系（示範）" }
+    {
+      "id": "warrior",
+      "name": "戰士系"
+    },
+    {
+      "id": "archer",
+      "name": "弓手系"
+    },
+    {
+      "id": "mage",
+      "name": "魔法師系"
+    },
+    {
+      "id": "healer",
+      "name": "治癒師系"
+    },
+    {
+      "id": "bard",
+      "name": "吟遊詩人系"
+    },
+    {
+      "id": "rogue",
+      "name": "盜賊系"
+    }
   ],
   "classes": [
-    { "id": "sample-warrior", "name": "示範戰士", "category": "warrior" },
-    { "id": "sample-mage", "name": "示範法師", "category": "mage" }
+    {
+      "id": "swordsman",
+      "name": "劍術士",
+      "category": "warrior"
+    },
+    {
+      "id": "warrior",
+      "name": "戰士",
+      "category": "warrior"
+    },
+    {
+      "id": "greatsword-warrior",
+      "name": "大劍戰士",
+      "category": "warrior"
+    },
+    {
+      "id": "archer",
+      "name": "弓手",
+      "category": "archer"
+    },
+    {
+      "id": "crossbowman",
+      "name": "弩手",
+      "category": "archer"
+    },
+    {
+      "id": "longbowman",
+      "name": "長弓兵",
+      "category": "archer"
+    },
+    {
+      "id": "lightning-mage",
+      "name": "電擊術士",
+      "category": "mage"
+    },
+    {
+      "id": "ice-mage",
+      "name": "冰霜術士",
+      "category": "mage"
+    },
+    {
+      "id": "fire-mage",
+      "name": "火焰術士",
+      "category": "mage"
+    },
+    {
+      "id": "mage",
+      "name": "魔法師",
+      "category": "mage"
+    },
+    {
+      "id": "monk",
+      "name": "修道士",
+      "category": "healer"
+    },
+    {
+      "id": "healer",
+      "name": "治癒師",
+      "category": "healer"
+    },
+    {
+      "id": "priest",
+      "name": "祭司",
+      "category": "healer"
+    },
+    {
+      "id": "dancer",
+      "name": "舞者",
+      "category": "bard"
+    },
+    {
+      "id": "musician",
+      "name": "樂師",
+      "category": "bard"
+    },
+    {
+      "id": "bard",
+      "name": "吟遊詩人",
+      "category": "bard"
+    },
+    {
+      "id": "rogue",
+      "name": "盜賊",
+      "category": "rogue"
+    },
+    {
+      "id": "fighter",
+      "name": "格鬥家",
+      "category": "rogue"
+    },
+    {
+      "id": "dual-blade",
+      "name": "雙刀客",
+      "category": "rogue"
+    }
   ]
 }
