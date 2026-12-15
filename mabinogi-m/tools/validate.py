@@ -1,4 +1,4 @@
-"""驗證 mabinogi-m/data 下的職業資料。
+"""驗證 mabinogi-m/data 下的職業資料與任務卷軸資料。
 
 用法（需先 `pip install jsonschema`）：
     python mabinogi-m/tools/validate.py
@@ -8,6 +8,8 @@
 2. 每個 data/classes/<id>.json 通過 data/schema.json
 3. 交叉檢查：檔名 = id；index 與職業檔一一對應、名稱與系別一致；
    category 存在於 index.categories；id 不重複
+4. data/quest-scrolls.json 通過 data/quest-scrolls.schema.json；
+   地區與卷軸 id 不重複；卷軸的 region 存在於 regions
 全部通過時 exit 0，否則列出錯誤並 exit 1。
 """
 
@@ -19,6 +21,7 @@ from jsonschema import Draft202012Validator
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 CLASSES = DATA / "classes"
+QUEST_SCROLLS = DATA / "quest-scrolls.json"
 
 
 def load(path):
@@ -74,11 +77,31 @@ def main():
     for cid in listed:
         errors.append(f"index.json: 列出的職業「{cid}」找不到 classes/{cid}.json")
 
+    scroll_count = 0
+    if QUEST_SCROLLS.exists():
+        scroll_v = Draft202012Validator(load(DATA / "quest-scrolls.schema.json"), format_checker=fmt)
+        qs = load(QUEST_SCROLLS)
+        errors += schema_errors(scroll_v, qs, "quest-scrolls.json")
+        region_ids = [r.get("id") for r in qs.get("regions", [])]
+        if len(region_ids) != len(set(region_ids)):
+            errors.append("quest-scrolls.json: regions 有重複的 id")
+        seen = set()
+        for s in qs.get("scrolls", []):
+            sid = s.get("id")
+            if sid in seen:
+                errors.append(f"quest-scrolls.json: scrolls 有重複的 id「{sid}」")
+            seen.add(sid)
+            if s.get("region") not in region_ids:
+                errors.append(f"quest-scrolls.json: {sid} 的 region「{s.get('region')}」不在 regions 中")
+        scroll_count = len(qs.get("scrolls", []))
+    else:
+        errors.append("找不到 data/quest-scrolls.json")
+
     if errors:
         print("\n".join(errors))
         print(f"\n驗證失敗：{len(errors)} 個錯誤")
         return 1
-    print(f"驗證通過：index.json + {len(files)} 個職業檔")
+    print(f"驗證通過：index.json + {len(files)} 個職業檔 + quest-scrolls.json（{scroll_count} 張卷軸）")
     return 0
 
 
