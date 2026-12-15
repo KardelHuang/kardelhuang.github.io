@@ -97,3 +97,87 @@ ul.sources { font-size: .85rem; }
   td:last-child { border-bottom: none; }
   td::before { content: attr(data-label); font-weight: 600; color: var(--muted); }
 }
+
+/* ---------- 任務看板（board.html） ---------- */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.small { font-size: .85rem; }
+
+.btn {
+  font: inherit;
+  font-size: .9rem;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--fg);
+  cursor: pointer;
+}
+.btn:hover:not(:disabled), .btn:focus-visible { border-color: var(--accent); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.danger { color: #cf222e; }
+.btn.small { font-size: .8rem; padding: 2px 8px; }
+
+input[type="text"], select {
+  font: inherit;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--fg);
+  max-width: 100%;
+}
+
+.char-list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 6px; }
+.char-list li {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+  padding: 6px 10px; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+}
+.char-list li.editing { border-color: var(--accent); }
+.char-name { font-weight: 600; overflow-wrap: anywhere; }
+.char-actions { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+.char-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.char-form input[type="text"] { width: 12em; }
+
+.toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+  margin: 20px 0 0; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+}
+.toolbar .check { display: inline-flex; align-items: center; gap: 4px; }
+.toolbar-actions { margin-left: auto; display: flex; gap: 6px; }
+
+.summary-list {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px;
+}
+.summary-list li {
+  display: flex; flex-direction: column; padding: 8px 12px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+}
+.summary-list li.all-done { border-color: #1a7f37; }
+
+.board-table th, .board-table td { vertical-align: middle; }
+.board-table thead th { text-align: center; white-space: normal; min-width: 5em; }
+.board-table thead th:first-child { text-align: left; }
+.board-table tbody th { font-weight: normal; white-space: normal; background: var(--card); min-width: 16em; }
+.board-table .check-cell { text-align: center; }
+.board-table input[type="checkbox"] { width: 1.3em; height: 1.3em; cursor: pointer; }
+.board-table select.count.done { border-color: #1a7f37; }
+.board-table tr.is-done .scroll-name { text-decoration: line-through; color: var(--muted); }
+.board-table tr.is-hidden { opacity: .6; }
+.board-table details { margin: 4px 0; font-size: .85rem; }
+.board-table details p { margin: .3em 0; }
+.tag { margin-left: 6px; font-size: .75rem; padding: 0 6px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+
+@media (min-width: 641px) {
+  /* 角色多時橫向捲動，卷軸欄固定在左側 */
+  .board-table tbody th, .board-table thead th:first-child { position: sticky; left: 0; z-index: 1; }
+  .board-table thead th:first-child { background: var(--bg); }
+}
+
+@media (max-width: 640px) {
+  .toolbar-actions { margin-left: 0; }
+  .char-actions { margin-left: 0; }
+  .board-table tbody th { border-bottom: 1px solid var(--line); min-width: 0; }
+  .board-table td.check-cell { text-align: left; align-items: center; }
+}

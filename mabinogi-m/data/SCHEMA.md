@@ -12,6 +12,7 @@ search_exclude: true
 - 機器可讀格式：
   - 職業檔：[`schema.json`](schema.json)（JSON Schema draft 2020-12）
   - 職業清單：[`index.schema.json`](index.schema.json)
+  - 每週任務卷軸：[`quest-scrolls.schema.json`](quest-scrolls.schema.json)（見文末「任務卷軸」）
 - 驗證：`pip install jsonschema` 後執行 `python mabinogi-m/tools/validate.py`，必須顯示「驗證通過」。
 
 ## 檔案配置
@@ -21,6 +22,8 @@ mabinogi-m/data/
 ├── schema.json            # 職業檔 schema
 ├── index.schema.json      # 職業清單 schema
 ├── SCHEMA.md              # 本文件
+├── quest-scrolls.schema.json  # 任務卷軸 schema
+├── quest-scrolls.json     # 任務卷軸資料（任務看板 board.html 使用）
 └── classes/
     ├── index.json         # 職業清單（首頁依此分組顯示）
     └── <class-id>.json    # 一職業一檔，檔名 = id
@@ -148,3 +151,78 @@ mabinogi-m/data/
 2. 在 `classes/index.json` 的 `classes` 加上同 `id`、`name`、`category` 的一筆；若是新系別，同時加到 `categories`。
 3. 更新 `index.json` 的 `updatedAt`。
 4. 執行 `python mabinogi-m/tools/validate.py` 確認通過。
+
+## `quest-scrolls.json`：每週任務卷軸
+
+任務看板（`board.html`）的卷軸清單。只收**各地區 NPC 販售、每週重置**的任務卷軸；
+重置時間固定為**每週一 06:00（台北時間，UTC+8）**，寫在程式中，不放在資料檔。
+
+| 欄位 | 型別 | 必填 | 說明 |
+|---|---|---|---|
+| `region` | `"TW"` | ✔ | 資料基準伺服器，固定 `TW` |
+| `updatedAt` | date | ✔ | 卷軸資料最後更新日期，顯示在看板頁 |
+| `isSample` | boolean | | `true` 表示示範用假資料，頁面會顯示警示；正式資料請省略 |
+| `regions` | array | ✔ | 地區清單，依顯示順序排列，至少一筆 |
+| `regions[].id` | string | ✔ | 地區 id（kebab-case） |
+| `regions[].name` | string | ✔ | 台服地區名稱 |
+| `scrolls` | array\<Scroll\> | ✔ | 任務卷軸；同地區內依陣列順序顯示 |
+
+### Scroll（任務卷軸）
+
+| 欄位 | 型別 | 必填 | 說明 |
+|---|---|---|---|
+| `id` | string | ✔ | kebab-case，全檔唯一。**看板以它在 localStorage 記錄進度，上線後不可變更**；建議以「地區-卷軸」命名，例如 `dunbarton-wolf-hunt` |
+| `region` | string | ✔ | 地區 id，需存在於 `regions` |
+| `npc` | string | ✔ | 販售 NPC（台服譯名） |
+| `name` | string | ✔ | 卷軸名稱（台服譯名） |
+| `price` | number ≥ 0 | ✔ | 價格 |
+| `currency` | string | ✔ | 幣別，例如「金幣」 |
+| `weeklyLimit` | integer 1–99 | ✔ | 每週可購買／完成次數。`1` 時看板顯示勾選框，`> 1` 時顯示次數（0..N） |
+| `objective` | string | ✔ | 任務內容摘要 |
+| `rewards` | array\<string\> | ✔ | 獎勵摘要，一項一筆，至少一項 |
+| `note` | string | | 補充說明 |
+| `sources` | array\<Source\> | ✔ | 至少一筆，格式同上方 Source |
+
+範例：
+
+```json
+{
+  "region": "TW",
+  "updatedAt": "2026-12-15",
+  "regions": [{ "id": "sample-village", "name": "示範村莊" }],
+  "scrolls": [
+    {
+      "id": "sample-village-hunt",
+      "region": "sample-village",
+      "npc": "示範雜貨商",
+      "name": "示範討伐卷軸",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 1,
+      "objective": "擊敗村莊附近的示範魔物 10 隻。",
+      "rewards": ["經驗值", "示範材料 ×3"],
+      "sources": [{ "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }]
+    }
+  ]
+}
+```
+
+### 看板的瀏覽器儲存格式（參考）
+
+進度存在 localStorage 的單一 key `mabinogi-m.quest-board`，匯出檔為同一份內容再加上 `app`、`exportedAt`：
+
+```json
+{
+  "version": 1,
+  "periodStart": 1797199200000,
+  "characters": [{ "id": "c...", "name": "角色名", "classId": "swordsman" }],
+  "progress": { "<scroll-id>": { "<character-id>": 1 } },
+  "hidden": ["<scroll-id>"],
+  "ui": { "region": "all", "onlyIncomplete": false, "showHidden": false }
+}
+```
+
+- `periodStart`：目前重置週期起點（UTC 毫秒）。開頁時與當下週期不同就清空 `progress`，角色、隱藏與介面設定保留。
+- `progress` 中找不到對應卷軸的 id 會保留但忽略，因此卷軸資料更新不會讓舊進度出錯；刪除卷軸前仍應避免重用其 id。
+- 格式變更時遞增 `version` 並在 `assets/board-core.js` 的 `normalizeState` 加上遷移。
+- 重置、正規化、匯出入邏輯的單元測試：`node --test "mabinogi-m/tests/*.test.js"`（Node 22+）。
