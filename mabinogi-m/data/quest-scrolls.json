@@ -1,0 +1,547 @@
+{
+  "$schema": "quest-scrolls.schema.json",
+  "region": "TW",
+  "updatedAt": "2026-12-15",
+  "regions": [
+    {
+      "id": "tirchonaill",
+      "name": "提爾克那"
+    },
+    {
+      "id": "dunbarton",
+      "name": "杜巴頓"
+    },
+    {
+      "id": "colhen",
+      "name": "庫漢"
+    }
+  ],
+  "scrolls": [
+    {
+      "id": "tirchonaill-gather-spider-web",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：蜘蛛絲",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付蜘蛛絲 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-gather-wheat",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：小麥",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付小麥 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-gather-potato",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：馬鈴薯",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付馬鈴薯 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-gather-bloody-herb",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：血紅藥草",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付血紅藥草（日服：ブラッディハーブ）×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-gather-wool",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：羊毛",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付羊毛 ×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-cook-fried-egg",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "料理卷軸：荷包蛋",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付荷包蛋 ×5",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-milk",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：牛奶",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付牛奶 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-corn",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：玉米",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付玉米 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-onion",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：洋蔥",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付洋蔥 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-nobinobi-mushroom",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：茁壯蘑菇",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付茁壯蘑菇（日服：ノビノビキノコ；韓服：쑥쑥버섯）×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-iron-ore",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：鐵礦石",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付鐵礦石 ×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-cook-apple-juice",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "料理卷軸：蘋果汁",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付蘋果汁 ×5",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "台服卷軸名稱未經台服來源確認，依日服網站品項翻譯；價格未證實，暫比照庫漢 900 金幣；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量為日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-hunt-frost-canyon",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "討伐卷軸：冰霜峽谷",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "於冰霜峽谷討伐（目標與數量待確認）",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-cook-steamed-clam",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "料理卷軸：蒸蛤蜊",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付蒸蛤蜊 ×5",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量依日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-arrowflower",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：箭花",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付箭花 ×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量依日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-egg",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：雞蛋",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付雞蛋 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量依日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-fine-log-plus",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：高級原木+",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付高級原木+ ×20",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量依日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-shellfish",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：貝類",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付貝類 ×10",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 張依使用者 2026-12-15 留言（彙整他區網站），日服網站同為每角色每週 3 張；交付數量依日服網站週合計 ÷ 3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-chainmail-boots",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：鎖甲靴",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作鎖甲靴並交付（數量待確認）",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-thick-leather-boots",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：厚皮甲靴",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作厚皮甲靴並交付（數量待確認）",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-thick-cloth-combat-shoes",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：厚布戰鬥服鞋子",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作厚布戰鬥服鞋子並交付（數量待確認）",
+      "rewards": [
+        "待確認（來源未列出獎勵）"
+      ],
+      "note": "名稱、價格 900 金幣來自台服遊戲內截圖（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 尋找鳥巢位置｜隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
