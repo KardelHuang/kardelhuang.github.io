@@ -254,3 +254,10 @@ test("匯入：名稱含 HTML 原樣保留為文字（由畫面以 textContent �
   assert.equal(r.ok, true);
   assert.equal(r.state.characters[0].name, "<img src=x onerror=alert(1)>".slice(0, 30));
 });
+
+test("formatPrice：null 顯示「價格待確認」，不顯示 0", () => {
+  assert.equal(core.formatPrice(null, "金幣"), "價格待確認");
+  assert.equal(core.formatPrice(undefined, "金幣"), "價格待確認");
+  assert.equal(core.formatPrice(0, "金幣"), "0 金幣");
+  assert.equal(core.formatPrice(900, "金幣"), "900 金幣");
+});

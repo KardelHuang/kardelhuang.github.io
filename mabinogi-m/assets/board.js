@@ -336,7 +336,7 @@
     return el("div", {}, [
       el("strong", { class: "scroll-name", text: s.name }),
       hidden ? el("span", { class: "tag", text: "已隱藏" }) : null,
-      el("div", { class: "muted small", text: s.npc + "・" + s.price + " " + s.currency + "・每週 " + s.weeklyLimit + " 次" }),
+      el("div", { class: "muted small", text: s.npc + "・" + C.formatPrice(s.price, s.currency) + "・每週 " + s.weeklyLimit + " 次" }),
       el("details", {}, [
         el("summary", { text: "任務內容與獎勵" }),
         el("p", { text: s.objective }),

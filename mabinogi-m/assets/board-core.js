@@ -261,6 +261,12 @@
 
   function clone(v) { return JSON.parse(JSON.stringify(v)); }
 
+  // 價格顯示：null（來源未列出價格）顯示「價格待確認」，不顯示 0。
+  function formatPrice(price, currency) {
+    if (typeof price !== "number" || !isFinite(price)) return "價格待確認";
+    return price + " " + (currency || "");
+  }
+
   return {
     VERSION: VERSION,
     STORAGE_KEY: STORAGE_KEY,
@@ -287,6 +293,7 @@
     newCharId: newCharId,
     addCharacter: addCharacter,
     updateCharacter: updateCharacter,
-    removeCharacter: removeCharacter
+    removeCharacter: removeCharacter,
+    formatPrice: formatPrice
   };
 });

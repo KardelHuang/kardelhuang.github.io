@@ -175,7 +175,7 @@ mabinogi-m/data/
 | `region` | string | ✔ | 地區 id，需存在於 `regions` |
 | `npc` | string | ✔ | 販售 NPC（台服譯名） |
 | `name` | string | ✔ | 卷軸名稱（台服譯名） |
-| `price` | number ≥ 0 | ✔ | 價格 |
+| `price` | number ≥ 0 或 `null` | ✔ | 價格；來源未列出時填 `null`（不要用 0 代替），頁面顯示「價格待確認」 |
 | `currency` | string | ✔ | 幣別，例如「金幣」 |
 | `weeklyLimit` | integer 1–99 | ✔ | 每週可購買／完成次數。`1` 時看板顯示勾選框，`> 1` 時顯示次數（0..N） |
 | `objective` | string | ✔ | 任務內容摘要 |
