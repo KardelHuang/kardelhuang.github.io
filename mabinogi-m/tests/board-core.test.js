@@ -261,3 +261,35 @@ test("formatPrice：null 顯示「價格待確認」，不顯示 0", () => {
   assert.equal(core.formatPrice(0, "金幣"), "0 金幣");
   assert.equal(core.formatPrice(900, "金幣"), "900 金幣");
 });
+
+test("資料更新後：舊進度以 id 對應，找不到的 id 忽略不報錯（真實 quest-scrolls.json）", () => {
+  const data = JSON.parse(require("node:fs").readFileSync(path.join(__dirname, "../data/quest-scrolls.json"), "utf8"));
+  const scrolls = data.scrolls;
+  const known = scrolls[0];
+  const saved = JSON.stringify({
+    version: 1,
+    periodStart: core.periodStart(NOW),
+    characters: [{ id: "c1", name: "角色一", classId: "" }],
+    progress: {
+      [known.id]: { c1: 1 },
+      "removed-scroll-id": { c1: 2 } // 舊版資料有、新版已移除的卷軸
+    },
+    hidden: ["removed-hidden-id"],
+    ui: { region: "removed-region", onlyIncomplete: false, showHidden: false }
+  });
+  const r = core.loadState(saved, NOW);
+  assert.equal(r.corrupt, false);
+  assert.equal(r.didReset, false);
+  assert.equal(core.getCount(r.state, known.id, "c1"), 1);
+  const visible = scrolls.length;
+  const totalTimes = scrolls.reduce((n, s) => n + s.weeklyLimit, 0);
+  const [summary] = core.remainingSummary(r.state, scrolls);
+  assert.equal(summary.total, visible); // 未知的隱藏 id 不影響計數
+  assert.equal(summary.remainingTimes, totalTimes - 1); // 未知的進度 id 不計入
+  // 每個 id 唯一且合法，看板才能穩定以 id 存進度
+  const ids = scrolls.map((s) => s.id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const id of ids) assert.match(id, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+  const regionIds = new Set(data.regions.map((g) => g.id));
+  for (const s of scrolls) assert.ok(regionIds.has(s.region), s.id);
+});
