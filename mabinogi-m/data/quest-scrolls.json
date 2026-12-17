@@ -1,0 +1,83 @@
+{
+  "$schema": "quest-scrolls.schema.json",
+  "region": "TW",
+  "updatedAt": "2026-12-15",
+  "isSample": true,
+  "regions": [
+    { "id": "sample-village", "name": "示範村莊" },
+    { "id": "sample-city", "name": "示範城市" }
+  ],
+  "scrolls": [
+    {
+      "id": "sample-village-hunt",
+      "region": "sample-village",
+      "npc": "示範雜貨商",
+      "name": "示範討伐卷軸",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 1,
+      "objective": "擊敗村莊附近的示範魔物 10 隻。",
+      "rewards": ["經驗值", "示範材料 ×3"],
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+      ]
+    },
+    {
+      "id": "sample-village-gather",
+      "region": "sample-village",
+      "npc": "示範雜貨商",
+      "name": "示範採集卷軸",
+      "price": 500,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "採集示範藥草 5 份交給 NPC。",
+      "rewards": ["金幣", "示範藥水 ×1"],
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+      ]
+    },
+    {
+      "id": "sample-village-delivery",
+      "region": "sample-village",
+      "npc": "示範旅店老闆",
+      "name": "示範送貨卷軸",
+      "price": 800,
+      "currency": "金幣",
+      "weeklyLimit": 1,
+      "objective": "把包裹送到示範城市的 NPC。",
+      "rewards": ["經驗值"],
+      "note": "示範用備註欄位。",
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+      ]
+    },
+    {
+      "id": "sample-city-dungeon",
+      "region": "sample-city",
+      "npc": "示範衛兵隊長",
+      "name": "示範地城卷軸",
+      "price": 2000,
+      "currency": "金幣",
+      "weeklyLimit": 2,
+      "objective": "通關示範地城 1 次。",
+      "rewards": ["示範裝備箱 ×1"],
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+      ]
+    },
+    {
+      "id": "sample-city-craft",
+      "region": "sample-city",
+      "npc": "示範工匠",
+      "name": "示範製作卷軸",
+      "price": 1500,
+      "currency": "金幣",
+      "weeklyLimit": 1,
+      "objective": "製作示範道具 2 個交給 NPC。",
+      "rewards": ["金幣", "示範材料 ×5"],
+      "sources": [
+        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+      ]
+    }
+  ]
+}
