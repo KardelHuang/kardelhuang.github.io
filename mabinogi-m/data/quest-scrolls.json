@@ -2,81 +2,1051 @@
   "$schema": "quest-scrolls.schema.json",
   "region": "TW",
   "updatedAt": "2026-12-15",
-  "isSample": true,
   "regions": [
-    { "id": "sample-village", "name": "示範村莊" },
-    { "id": "sample-city", "name": "示範城市" }
+    {
+      "id": "tirchonaill",
+      "name": "提爾克那"
+    },
+    {
+      "id": "dunbarton",
+      "name": "杜巴頓"
+    },
+    {
+      "id": "colhen",
+      "name": "庫漢"
+    },
+    {
+      "id": "bangor",
+      "name": "班克爾"
+    },
+    {
+      "id": "emainmacha",
+      "name": "艾明馬夏"
+    }
   ],
   "scrolls": [
     {
-      "id": "sample-village-hunt",
-      "region": "sample-village",
-      "npc": "示範雜貨商",
-      "name": "示範討伐卷軸",
-      "price": 1000,
-      "currency": "金幣",
-      "weeklyLimit": 1,
-      "objective": "擊敗村莊附近的示範魔物 10 隻。",
-      "rewards": ["經驗值", "示範材料 ×3"],
-      "sources": [
-        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
-      ]
-    },
-    {
-      "id": "sample-village-gather",
-      "region": "sample-village",
-      "npc": "示範雜貨商",
-      "name": "示範採集卷軸",
-      "price": 500,
+      "id": "tirchonaill-gather-spider-web",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：蜘蛛絲",
+      "price": 300,
       "currency": "金幣",
       "weeklyLimit": 3,
-      "objective": "採集示範藥草 5 份交給 NPC。",
-      "rewards": ["金幣", "示範藥水 ×1"],
+      "objective": "交付蜘蛛絲（韓服：거미줄）×10",
+      "rewards": [
+        "日常採集經驗值 191",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
       "sources": [
-        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
       ]
     },
     {
-      "id": "sample-village-delivery",
-      "region": "sample-village",
-      "npc": "示範旅店老闆",
-      "name": "示範送貨卷軸",
-      "price": 800,
+      "id": "tirchonaill-gather-bloody-herb",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：血紅藥草",
+      "price": 300,
       "currency": "金幣",
-      "weeklyLimit": 1,
-      "objective": "把包裹送到示範城市的 NPC。",
-      "rewards": ["經驗值"],
-      "note": "示範用備註欄位。",
+      "weeklyLimit": 3,
+      "objective": "交付血紅藥草（韓服：블러디 허브）×20",
+      "rewards": [
+        "藥草採集經驗值 191",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
       "sources": [
-        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
       ]
     },
     {
-      "id": "sample-city-dungeon",
-      "region": "sample-city",
-      "npc": "示範衛兵隊長",
-      "name": "示範地城卷軸",
-      "price": 2000,
+      "id": "tirchonaill-gather-wool",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：羊毛",
+      "price": 300,
       "currency": "金幣",
-      "weeklyLimit": 2,
-      "objective": "通關示範地城 1 次。",
-      "rewards": ["示範裝備箱 ×1"],
+      "weeklyLimit": 3,
+      "objective": "交付羊毛（韓服：양털）×20",
+      "rewards": [
+        "剪羊毛經驗值 252",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
       "sources": [
-        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
       ]
     },
     {
-      "id": "sample-city-craft",
-      "region": "sample-city",
-      "npc": "示範工匠",
-      "name": "示範製作卷軸",
-      "price": 1500,
+      "id": "tirchonaill-gather-wheat",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：小麥",
+      "price": 300,
       "currency": "金幣",
-      "weeklyLimit": 1,
-      "objective": "製作示範道具 2 個交給 NPC。",
-      "rewards": ["金幣", "示範材料 ×5"],
+      "weeklyLimit": 3,
+      "objective": "交付小麥（韓服：밀）×10",
+      "rewards": [
+        "收割經驗值 191",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
       "sources": [
-        { "title": "示範來源", "url": "https://example.com/", "accessedAt": "2026-12-15" }
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-gather-potato",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "採集卷軸：馬鈴薯",
+      "price": 300,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付馬鈴薯（韓服：감자）×10",
+      "rewards": [
+        "鋤地經驗值 191",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-cook-fried-egg",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "料理卷軸：荷包蛋",
+      "price": 300,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付荷包蛋（韓服：달걀프라이）×5",
+      "rewards": [
+        "料理經驗值 191",
+        "提爾克那補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-craft-campfire-kit",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "製作卷軸：專業營火套組",
+      "price": 300,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付專業營火套組（韓服：전문 캠프파이어 키트）×3",
+      "rewards": [
+        "手工藝經驗值 297",
+        "提爾克那改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "tirchonaill-craft-magic-grenade-parts",
+      "region": "tirchonaill",
+      "npc": "提爾克那佈告欄",
+      "name": "製作卷軸：魔法榴彈零件",
+      "price": 300,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付魔法榴彈零件（韓服：마법 유탄 부품）×10",
+      "rewards": [
+        "手工藝經驗值 340",
+        "提爾克那改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 300 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-milk",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：牛奶",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付牛奶（韓服：우유）×10",
+      "rewards": [
+        "日常採集經驗值 252",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-iron-ore",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：鐵礦石",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付鐵礦石（韓服：철 광석）×20",
+      "rewards": [
+        "採礦經驗值 191",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-nobinobi-mushroom",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：茁壯蘑菇",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付茁壯蘑菇（韓服：쑥쑥 버섯）×20",
+      "rewards": [
+        "藥草採集經驗值 252",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-corn",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：玉米",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付玉米（韓服：옥수수）×10",
+      "rewards": [
+        "收割經驗值 191",
+        "杜巴頓補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-gather-onion",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "採集卷軸：洋蔥",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付洋蔥（韓服：양파）×10",
+      "rewards": [
+        "鋤地經驗值 191",
+        "杜巴頓補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-cook-apple-juice",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "料理卷軸：蘋果汁",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付蘋果汁（韓服：사과 주스）×5",
+      "rewards": [
+        "料理經驗值 252",
+        "杜巴頓補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-craft-crescent-edge-sword",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "製作卷軸：新月刃劍",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付新月刃劍（韓服：크레센트 엣지소드）×2",
+      "rewards": [
+        "鍛造經驗值 381",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-craft-grand-crossbow",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "製作卷軸：大型十字弓",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付大型十字弓（韓服：그랜드 크로스보우）×2",
+      "rewards": [
+        "木工經驗值 381",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dunbarton-craft-lotus-healing-wand",
+      "region": "dunbarton",
+      "npc": "杜巴頓佈告欄",
+      "name": "製作卷軸：蓮花治療短杖",
+      "price": 480,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付蓮花治療短杖（韓服：로터스 힐링 완드）×2",
+      "rewards": [
+        "魔法工藝經驗值 381",
+        "杜巴頓改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 480 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-hunt-frost-canyon",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "討伐卷軸：冰霜峽谷",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "於冰霜峽谷討伐（目標與數量待確認）",
+      "rewards": [
+        "待確認（韓服、日服資料都沒有這張卷軸）"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依使用者確認與韓服資料「所有卷軸每週 3 張」",
+      "sources": [
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-cook-steamed-clam",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "料理卷軸：蒸蛤蜊",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付蒸蛤蜊（韓服：조개찜）×5",
+      "rewards": [
+        "料理經驗值 314",
+        "庫漢改良型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-arrowflower",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：箭花",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付箭花（韓服：화살꽃）×20",
+      "rewards": [
+        "藥草採集經驗值 191",
+        "庫漢補給型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-egg",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：雞蛋",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付雞蛋（韓服：달걀）×10",
+      "rewards": [
+        "日常採集經驗值 191",
+        "庫漢補給型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-fine-log-plus",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：高級原木+",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付高級原木+（韓服：상급 통나무+）×20",
+      "rewards": [
+        "伐木經驗值 314",
+        "庫漢改良型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-gather-shellfish",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "採集卷軸：貝類",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付貝類（韓服：조개）×10",
+      "rewards": [
+        "鋤地經驗值 191",
+        "庫漢補給型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-chainmail-boots",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：鎖甲靴",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付鎖甲靴（韓服：사슬 갑옷 신발）×2",
+      "rewards": [
+        "重甲製作經驗值 285",
+        "庫漢改良型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-thick-leather-boots",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：厚皮甲靴",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付厚皮甲靴（韓服：두꺼운 가죽 갑옷 신발）×2",
+      "rewards": [
+        "輕甲製作經驗值 285",
+        "庫漢改良型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "colhen-craft-thick-cloth-combat-shoes",
+      "region": "colhen",
+      "npc": "庫漢佈告欄",
+      "name": "製作卷軸：厚布戰鬥服鞋子",
+      "price": 900,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付厚布戰鬥服鞋子（韓服：두꺼운 전투복 신발）×2",
+      "rewards": [
+        "布衣製作經驗值 285",
+        "庫漢改良型材料箱 ×1"
+      ],
+      "note": "卷軸名稱與價格 900 金幣經台服遊戲內截圖確認（庫漢佈告欄，2026-12-15，ACME-15 使用者提供）；截圖顯示購買 0/3；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "瑪奇 Mobile 隱藏任務卡關 FAQ（波波攻略島，台服；佈告欄可用金幣買任務卷）",
+          "url": "https://bobogameguides.com/mabinogi-mobile/guides/quests-faq.html",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-gather-bean",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "採集卷軸：豆子",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付豆子（韓服：콩）×10",
+      "rewards": [
+        "收割經驗值 221",
+        "班克爾補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-gather-parsnip",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "採集卷軸：歐洲防風草",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付歐洲防風草（韓服：파스닙）×10",
+      "rewards": [
+        "鋤地經驗值 221",
+        "班克爾補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-cook-roasted-potato",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "料理卷軸：烤馬鈴薯",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付烤馬鈴薯（韓服：통감자구이）×5",
+      "rewards": [
+        "料理經驗值 252",
+        "班克爾補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "title": "任務掲示板の納品表｜4街の週ごとの必要数（日服攻略網站，2026-12-11 更新）",
+          "url": "https://mabinogi.inacross-guide.com/board-materials/",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-craft-lon-edge-sword-s",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "製作卷軸：隆刃劍S",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付隆刃劍S（韓服：론 엣지소드S）×2",
+      "rewards": [
+        "鍛造經驗值 426",
+        "班克爾改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-craft-light-crossbow-s",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "製作卷軸：輕型十字弓S",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付輕型十字弓S（韓服：라이트 크로스보우S）×2",
+      "rewards": [
+        "木工經驗值 426",
+        "班克爾改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "bangor-craft-marble-healing-wand-s",
+      "region": "bangor",
+      "npc": "班克爾佈告欄",
+      "name": "製作卷軸：大理石治療短杖S",
+      "price": 1000,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付大理石治療短杖S（韓服：마블 힐링 완드S）×2",
+      "rewards": [
+        "魔法工藝經驗值 426",
+        "班克爾改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格 1000 金幣依韓服資料，台服未確認；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致；日服網站標註班克爾為借用韓服資料",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-gather-hazelnut",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "採集卷軸：榛果",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付榛果（韓服：헤이즐넛）×10",
+      "rewards": [
+        "日常採集經驗值 238",
+        "艾明馬夏南部補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-gather-sticky-grass",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "採集卷軸：黏黏草",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付黏黏草（韓服：끈적 풀）×10",
+      "rewards": [
+        "藥草採集經驗值 245",
+        "艾明馬夏南部補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-gather-rice",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "採集卷軸：稻米",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付稻米（韓服：쌀）×10",
+      "rewards": [
+        "收割經驗值 238",
+        "艾明馬夏補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-gather-pumpkin",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "採集卷軸：南瓜",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付南瓜（韓服：호박）×10",
+      "rewards": [
+        "鋤地經驗值 238",
+        "艾明馬夏補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-cook-mayo-stir-fried-meat",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "料理卷軸：美乃滋炒肉",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "交付美乃滋炒肉（韓服：마요네즈 고기볶음）×5",
+      "rewards": [
+        "料理經驗值 252",
+        "艾明馬夏補給型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-craft-scale-armor-boots-s",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "製作卷軸：鱗甲靴S",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付鱗甲靴S（韓服：비늘 갑옷 신발S）×2",
+      "rewards": [
+        "重甲製作經驗值 324",
+        "艾明馬夏改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-craft-leather-armor-boots-s",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "製作卷軸：皮甲靴S",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付皮甲靴S（韓服：가죽 갑옷 신발S）×2",
+      "rewards": [
+        "輕甲製作經驗值 324",
+        "艾明馬夏改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "emainmacha-craft-combat-shoes-s",
+      "region": "emainmacha",
+      "npc": "艾明馬夏佈告欄",
+      "name": "製作卷軸：戰鬥服鞋子S",
+      "price": null,
+      "currency": "金幣",
+      "weeklyLimit": 3,
+      "objective": "製作並交付戰鬥服鞋子S（韓服：전투복 신발S）×2",
+      "rewards": [
+        "布衣製作經驗值 324",
+        "艾明馬夏改良型材料箱 ×1"
+      ],
+      "note": "台服卷軸名稱、技能與獎勵用語依韓服資料翻譯，遊戲內譯名可能不同；價格：來源未列出艾明馬夏的價格，填 null（頁面顯示「價格待確認」）；每週上限 3 依韓服資料「所有卷軸每週 3 張」，與使用者確認一致",
+      "sources": [
+        {
+          "title": "마비노기 모바일/생활 스킬 — 임무 게시판별 납품 퀘스트 일람（韓服，나무위키鏡像，2026-10-21 修訂）",
+          "url": "https://dark.namu.moe/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%EC%83%9D%ED%99%9C%20%EC%8A%A4%ED%82%AC",
+          "accessedAt": "2026-12-15"
+        }
       ]
     }
   ]

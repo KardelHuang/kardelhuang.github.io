@@ -51,7 +51,7 @@
         "region": { "$ref": "#/$defs/id", "description": "地區 id，需存在於 regions" },
         "npc": { "type": "string", "minLength": 1, "description": "販售 NPC（台服譯名）" },
         "name": { "type": "string", "minLength": 1, "description": "卷軸名稱（台服譯名）" },
-        "price": { "type": "number", "minimum": 0, "description": "價格" },
+        "price": { "type": ["number", "null"], "minimum": 0, "description": "價格；來源未列出時填 null，頁面顯示「價格待確認」" },
         "currency": { "type": "string", "minLength": 1, "description": "幣別，例如「金幣」" },
         "weeklyLimit": { "type": "integer", "minimum": 1, "maximum": 99, "description": "每週可購買／完成次數" },
         "objective": { "type": "string", "minLength": 1, "description": "任務內容摘要" },
